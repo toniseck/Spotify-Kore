@@ -1,0 +1,10 @@
+{
+  "id": "som-no-kore",
+  "name": "Som no Kore",
+  "version": "0.1.0",
+  "author": "Toni",
+  "description": "Carregue músicas, álbuns e playlists do Spotify no painel de plugins do Kore com o player oficial.",
+  "category": "audio",
+  "entry_js": "index.js",
+  "permissions": ["ui.inject", "ui.network"]
+}
